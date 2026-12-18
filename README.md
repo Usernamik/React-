@@ -117,7 +117,7 @@ flowchart TD
   BooksScreen --> BookCard["BookCard × N"]
 ```
 
-Адреса застосунку на Vercel: `https://<project>.vercel.app/`.
+
 
 ## Підсумок за рівнями
 
