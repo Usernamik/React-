@@ -30,7 +30,7 @@
 | `/books/:id` | Сторінка книжки; `id` — ключ твору Open Library (напр. `OL20168133W`) |
 | `*`          | Сторінка 404                                                          |
 
-Маршрутизація — React Router (`BrowserRouter`, `Routes`, `NavLink`, `useParams`). Для Vite-застосунку в корені лежить `vercel.json` із rewrite на `index.html`, щоб пряме посилання на внутрішню сторінку після оновлення не давало 404.
+Маршрутизація — React Router (`BrowserRouter`, `Routes`, `NavLink`, `useParams`). Застосунок опубліковано на GitHub Pages за адресою https://usernamik.github.io/React-/. Пряме посилання на внутрішню сторінку працює так: workflow копіює `index.html` у `404.html`, тому GitHub Pages повертає застосунок для будь-якого шляху, а `base` у `vite.config.js` і `basename` у `src/main.jsx` враховують адресу `/React-/`.
 
 ## API
 
@@ -57,7 +57,7 @@
 - CSS без сторонніх бібліотек
 - localStorage — записи сну не виходять за межі браузера
 - Open Library API — книжки в «Бібліотеці»
-- Публікація на Github
+- Публікація на GitHub Pages
 
 ## Запуск
 
@@ -117,12 +117,10 @@ flowchart TD
   BooksScreen --> BookCard["BookCard × N"]
 ```
 
-
-
 ## Підсумок за рівнями
 
 - **E** — компоненти з пропсами, `useState`/`useEffect` (localStorage, таймери), обробники подій, списки зі стабільними ключами, керована форма, ESLint і Prettier, дерево компонентів у Mermaid.
-- **D** — React Router із динамічним маршрутом `/books/:id` і сторінкою 404, публічний REST API (Open Library), модуль API, окремі сторінки списку й деталей, стани завантаження/помилки/порожнього результату, скасування запитів, `vercel.json`, публічна змінна `VITE_`.
+- **D** — React Router із динамічним маршрутом `/books/:id` і сторінкою 404, публічний REST API (Open Library), модуль API, окремі сторінки списку й деталей, стани завантаження/помилки/порожнього результату, скасування запитів, публікація на GitHub Pages (`404.html`), публічна змінна `VITE_`.
 - **C і вище** — наступні кроки: спільний стан через `useReducer`/Context, форма на React Hook Form + Zod із запитом на запис, перевірка axe, діаграма потоку даних.
 
 ## Використання AI
